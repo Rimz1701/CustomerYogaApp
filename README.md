@@ -1,50 +1,153 @@
-# Welcome to your Expo app 👋
+# 🌟✨🧘‍♀️ YOGA FLOW APP 🧘‍♀️✨🌟
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+> **🎯 A vibrant, minimalist yoga course app that brings peace to your mobile experience!** 📱✨
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀⚡ FEATURES THAT WILL BLOW YOUR MIND! ⚡🚀
 
-   ```bash
-   npm install
-   ```
+### 🌈 **AMAZING FEATURES**
+- 🔐 **Super Simple Login** - No complicated stuff, just tap and go!
+- 🎯 **Course Discovery** - Find your perfect yoga journey
+- 📚 **My Courses** - Keep track of your progress
+- 🎨 **Beautiful Design** - Blue & white magic ✨
+- 📱 **Mobile Optimized** - Works perfectly on your phone!
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🎮🎯 QUICK START - LET'S GET ROLLING! 🎯🎮
 
-In the output, you'll find options to open the app in a
+### 📋 **What You Need** 📋
+- 💻 Node.js (v16 or higher)
+- 📦 npm or yarn
+- ⚡ Expo CLI
+- 📱 iOS Simulator or Android Emulator (optional)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### 🛠️ **Installation Steps** 🛠️
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+#### 1️⃣ **Clone the Magic** 🪄
 ```bash
-npm run reset-project
+git clone <repository-url>
+cd customer-app
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+#### 2️⃣ **Install the Goodies** 📦
+```bash
+npm install
+```
 
-## Learn more
+#### 3️⃣ **Start the Party** 🎉
+```bash
+npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+#### 4️⃣ **Choose Your Adventure** 🎮
+- 📱 **Scan QR code** with **Expo Go** app
+- 🍎 Press `i` for **iOS simulator**
+- 🤖 Press `a` for **Android emulator**
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## 🔑🔐 LOGIN CREDENTIALS - YOUR GOLDEN TICKET! 🔐🔑
 
-Join our community of developers creating universal apps.
+| 🆔 **Email** | 🔒 **Password** |
+|---------------|-----------------|
+| `khang@beo.com` | `123` |
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+
+## 📁🗂️ APP STRUCTURE - BEHIND THE SCENES! 🗂️📁
+
+```
+customer-app/
+├── 🎯 App.tsx                    # 🏠 Main app component
+├── 📱 screens/
+│   ├── 🔐 LoginScreen.tsx        # 🚪 Authentication screen
+│   ├── 📝 SignupScreen.tsx       # ✍️ Registration screen
+│   ├── 🏠 HomeScreen.tsx         # 🔍 Course discovery
+│   └── 👤 ProfileScreen.tsx      # 🎭 User profile
+├── 🧭 navigation/
+│   ├── 🔐 AuthStack.tsx          # 🚪 Auth navigation
+│   └── 🎯 MainTabNavigator.tsx   # 🏠 Main app navigation
+└── 🎨 constants/
+    └── 🌈 Colors.ts              # 🎨 App color scheme
+```
+
+---
+
+## 🎨✨ DESIGN FEATURES - BEAUTY IN SIMPLICITY! ✨🎨
+
+### 🌟 **What Makes It Special**
+- 🎯 **Minimalist Magic** - Clean, uncluttered design
+- 🔵⚪ **Blue & White Theme** - Professional and peaceful
+- 🎭 **Material Icons** - Consistent and beautiful
+- 📱 **Responsive Layout** - Works on all screen sizes
+- ✨ **Smooth Animations** - Enhanced user experience
+
+---
+
+## 🛠️🔧 TECH STACK - THE WIZARDRY BEHIND IT! 🔧🛠️
+
+| 🎯 **Technology** | 🚀 **Purpose** |
+|-------------------|----------------|
+| ⚛️ **React Native** | Cross-platform mobile development |
+| 🚀 **Expo** | Development platform and tools |
+| 📝 **TypeScript** | Type-safe JavaScript |
+| 🧭 **React Navigation** | Navigation between screens |
+| 🎭 **Material Community Icons** | Beautiful icon library |
+
+---
+
+## 📚🎓 AVAILABLE COURSES - YOUR YOGA JOURNEY! 🎓📚
+
+### 🌱 **Beginner Friendly**
+- 🍃 **Yoga for Beginners** - Foundation poses and breathing
+- 🧘‍♀️ **Mindful Morning Flow** - Gentle morning routine
+
+### 🧘‍♂️ **Intermediate Level**
+- 💚 **Therapeutic Yoga for Joints** - Joint health and pain relief
+- 🧘‍♀️ **Breathing and Meditation** - Mindfulness and meditation
+
+### 💪 **Advanced Level**
+- ⚡ **Advanced Power Yoga** - High-intensity flow
+
+---
+
+## 🔧⚙️ DEVELOPMENT - FOR THE CURIOUS MINDS! ⚙️🔧
+
+### 📁 **Project Structure**
+- 📱 **Screens** - Individual app screens
+- 🧭 **Navigation** - Routing and navigation logic
+- 🎨 **Constants** - App-wide constants and colors
+- 🧩 **Components** - Reusable UI components
+
+### 🎯 **Key Components**
+- 🔐 **Authentication Flow** - Login and signup screens
+- 🔍 **Course Discovery** - Browse and search courses
+- 👤 **Profile Management** - User profile and settings
+- 🧭 **Tab Navigation** - Main app navigation
+
+---
+
+## 📄📜 LICENSE - THE LEGAL STUFF! 📜📄
+
+> **🎓 This project is for educational purposes.**
+
+---
+
+## 👨‍💻🌟 DEVELOPER - THE MASTERMIND! 🌟👨‍💻
+
+### 🎭 **Built with ❤️ by**
+> **🌟 Lê Nguyên Khang 🌟**
+
+---
+
+## 🧘‍♀️✨ MIND, BODY, SPIRIT ✨🧘‍♀️
+
+> **🌟 Find your inner peace with our beautiful yoga app! 🌟**
+
+---
+
+### 🎉🎊 **Ready to start your yoga journey? Let's go!** 🎊🎉
+
+> **🚀 Download, install, and begin your transformation today! 🚀**
